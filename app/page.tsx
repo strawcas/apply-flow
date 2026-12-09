@@ -154,6 +154,8 @@ export default function HomePage() {
                 >
                     <a href="#features">Features</a>
                     <a href="#how-it-works">How it works</a>
+                    <Link href="/privacy">Privacy</Link>
+                    <Link href="/terms">Terms</Link>
                 </nav>
                 <div className="flex items-center gap-5 text-[16px] font-[550] max-[600px]:gap-3 max-[600px]:text-[14px] max-[400px]:w-full max-[400px]:justify-between">
                     <ThemeToggle compact />
@@ -289,6 +291,10 @@ export default function HomePage() {
             </main>
             <footer className="[width:min(1240px,_calc(100%_-_96px))] flex items-center justify-between gap-6 mx-auto py-8 [&_>_p]:text-[13px] [&_>_p]:text-[var(--muted)] [&_>_span]:text-[13px] [&_>_span]:text-[var(--muted)] max-[1100px]:[width:calc(100%_-_64px)] max-[850px]:flex-wrap max-[850px]:[&_>_p]:hidden max-[600px]:[width:calc(100%_-_40px)] max-[600px]:gap-[14px] max-[600px]:[&_>_span]:text-[12px]">
                 <Brand compact />
+                <nav aria-label="Legal" className="flex gap-6 text-[13px] text-[var(--muted)] [&_a:hover]:text-[var(--accent-foreground,var(--blue))]">
+                    <Link href="/privacy">Privacy</Link>
+                    <Link href="/terms">Terms</Link>
+                </nav>
                 <span>© {new Date().getFullYear()} ApplyFlow</span>
             </footer>
         </div>
